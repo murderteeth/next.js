@@ -32,3 +32,5 @@ To contribute to [our examples](./examples), please see
 - [Adding a new feature](./contributing/core/adding-features.md)
 - [Developing Using Local App](./contributing/core/developing-using-local-app.md)
 <!-- - [Using the VS Code Debugger](./contributing/core/vscode-debugger.md) -->
+
+- [Code of Conduct](./CODE_OF_CONDUCT.md)
